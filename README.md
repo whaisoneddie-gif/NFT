@@ -11,7 +11,7 @@ PP.D
 
  Chapter 1: Personal Computers (Step-by-Step)
 
- 1. What is a Personal Computer (PC)?
+    What is a Personal Computer (PC)?
 
 A personal computer is an electronic device that receives data, processes it, stores it, and produces output.
 
@@ -24,7 +24,7 @@ Examples:
 A computer is made up of hardware (physical parts) and software (programs and operating systems).
 
 
-2. Main Components Inside a Computer
+    Main Components Inside a Computer
 
 A. Motherboard
 
@@ -40,9 +40,8 @@ It connects:
 * Graphics card
 * Network card
 
----
+        B. CPU (Central Processing Unit)
 
-### B. CPU (Central Processing Unit)
 
 The CPU is the "brain" of the computer.
 
@@ -59,9 +58,7 @@ Examples:
 
 Without the CPU, the computer cannot operate.
 
----
-
-### C. RAM (Random Access Memory)
+     C. RAM (Random Access Memory)
 
 RAM is temporary memory.
 
@@ -80,7 +77,7 @@ Important:
 
 ---
 
-### D. Storage Drive
+     D. Storage Drive
 
 Stores files permanently.
 
@@ -98,7 +95,7 @@ Stores:
 
 ---
 
-### E. Power Supply Unit (PSU)
+     E. Power Supply Unit (PSU)
 
 The PSU converts wall electricity into power the computer can use.
 
@@ -109,7 +106,7 @@ Without the PSU:
 
 ---
 
-### F. Network Interface Card (NIC)
+    F. Network Interface Card (NIC)
 
 Allows the computer to connect to:
 
@@ -121,7 +118,7 @@ As a networking student, this component is very important.
 
 ---
 
-# 3. How Components Work Together
+     3. How Components Work Together
 
 Imagine opening Google Chrome:
 
@@ -135,11 +132,11 @@ Every computer task follows this basic process.
 
 ---
 
-# 4. Keeping Computer Components Safe
+     4. Keeping Computer Components Safe
 
 Computers are delicate electronic devices.
 
-### Protect from Dust
+    Protect from Dust
 
 Dust can:
 
@@ -152,9 +149,8 @@ Good practice:
 * Clean regularly.
 * Keep vents open.
 
----
-
-### Protect from Heat
+  
+       -Protect from Heat
 
 Too much heat can damage:
 
@@ -174,7 +170,7 @@ Good practice:
 
 ---
 
-### Protect from Liquids
+    Protect from Liquids
 
 Water can cause:
 
@@ -187,7 +183,7 @@ Never:
 
 ---
 
-### Handle Components Carefully
+    Handle Components Carefully
 
 When installing hardware:
 
@@ -202,7 +198,7 @@ Good:
 
 ---
 
-# 5. What is Electrical Safety?
+    5. What is Electrical Safety?
 
 Electricity powers computers.
 
@@ -213,7 +209,7 @@ Incorrect handling can:
 
 Safety rules:
 
-### Rule 1: Turn Off Power
+    Rule 1: Turn Off Power
 
 Before opening a PC:
 
@@ -224,7 +220,7 @@ Never work inside a powered computer.
 
 ---
 
-### Rule 2: Do Not Touch Exposed Wires
+     Rule 2: Do Not Touch Exposed Wires
 
 Damaged wires can:
 
@@ -235,7 +231,7 @@ Replace damaged cables immediately.
 
 ---
 
-### Rule 3: Use Proper Grounding
+    Rule 3: Use Proper Grounding
 
 Grounding safely directs excess electricity away.
 
@@ -246,7 +242,7 @@ This protects:
 
 ---
 
-# 6. What is ESD?
+    6. What is ESD?
 
 ESD = Electrostatic Discharge
 
@@ -268,7 +264,7 @@ That shock is ESD.
 
 ---
 
-### Why ESD is Dangerous
+    Why ESD is Dangerous
 
 Humans may not feel small static charges.
 
@@ -283,7 +279,7 @@ A tiny static discharge can permanently damage hardware.
 
 ---
 
-# 7. ESD Protection Methods
+    7. ESD Protection Methods
 
 ### Method 1: Wear an Anti-Static Wrist Strap
 
@@ -303,9 +299,7 @@ An ESD mat:
 * Prevents static buildup.
 * Protects components during repairs.
 
----
-
-### Method 3: Touch Grounded Metal
+       Method 3: Touch Grounded Metal
 
 Before touching components:
 
@@ -318,7 +312,7 @@ This removes static charge.
 
 ---
 
-### Method 4: Store Components Properly
+    Method 4: Store Components Properly
 
 Use anti-static bags.
 
